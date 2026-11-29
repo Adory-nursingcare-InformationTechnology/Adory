@@ -32,7 +32,7 @@
   if(form){
     var params=new URLSearchParams(location.search),sel=form.querySelector('#inquiry_type');
     if(sel&&params.get('type')==='doc')sel.value='資料請求';
-    if(sel&&params.get('type')==='demo')sel.value='無料相談・デモを希望';
+    if(sel&&params.get('type')==='demo')sel.value='無料相談を希望';
     form.addEventListener('submit',function(){
       var redirect=form.querySelector('input[name="redirect"]');
       var isDoc=sel&&sel.value==='資料請求';
